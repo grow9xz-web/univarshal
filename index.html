@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2614669135676547');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2614669135676547&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE CR!CKET UN!VERSE</title>
+  <meta name="description" content="Real-Time Toss, Live Coverage and Instant Predictions by Manu Bhai Gandhi.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="THE CR!CKET UN!VERSE">
+  <meta property="og:description" content="Real-Time Toss • Live Coverage • Instant Predictions">
+  <meta property="og:image" content="manu-bhai.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE CR!CKET UN!VERSE">
+  <meta name="twitter:description" content="Real-Time Toss • Live Coverage • Instant Predictions">
+  <meta name="twitter:image" content="manu-bhai.jpg">
+  <link rel="preload" as="image" href="universh.jpg">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(212, 255, 0, 0.12), transparent 22rem),
+        radial-gradient(circle at 15% 85%, rgba(24, 140, 82, 0.24), transparent 18rem),
+        linear-gradient(145deg, #07130d 0%, #10281c 55%, #061009 100%);
+      color: #fff;
+    }
+
+    .container {
+      position: relative;
+      isolation: isolate;
+      width: min(350px, 100%);
+      padding: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 255, 0, 0.38);
+      border-radius: 24px;
+      background:
+        linear-gradient(145deg, rgba(24, 72, 49, 0.96), rgba(6, 26, 18, 0.98)),
+        linear-gradient(135deg, #d4ff00, #0a5c38);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.58),
+        0 0 28px rgba(212, 255, 0, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      text-align: center;
+    }
+
+    .container::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 180px;
+      height: 180px;
+      top: -95px;
+      left: -65px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 255, 0, 0.22), transparent 68%);
+    }
+
+    .container::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(120deg, transparent 25%, rgba(255, 255, 255, 0.035) 50%, transparent 75%);
+      pointer-events: none;
+    }
+
+    .profile {
+      margin-top: 10px;
+    }
+
+    .profile-avatar {
+      width: 110px;
+      height: 110px;
+      margin: 0 auto;
+      display: block;
+      border: 3px solid #d4ff00;
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 5px rgba(212, 255, 0, 0.08),
+        0 0 28px rgba(212, 255, 0, 0.42),
+        0 12px 24px rgba(0, 0, 0, 0.35);
+      object-fit: cover;
+      object-position: center;
+    }
+
+    h1 {
+      margin-top: 15px;
+      font-size: 25px;
+      letter-spacing: 1.2px;
+      text-shadow: 0 2px 12px rgba(212, 255, 0, 0.16);
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      color: #ccc;
+      font-size: 14px;
+    }
+
+    .members {
+      margin-top: 10px;
+      color: #f4db57;
+      font-weight: bold;
+    }
+
+    .stats {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 0;
+      padding: 12px 5px;
+      border: 1px solid rgba(212, 255, 0, 0.42);
+      border-radius: 14px;
+      background:
+        linear-gradient(145deg, rgba(212, 255, 0, 0.16), rgba(255, 255, 255, 0.03)),
+        rgba(5, 44, 27, 0.72);
+      box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.07);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(212, 255, 0, 0.82);
+    }
+
+    .card h2 {
+      font-size: 18px;
+    }
+
+    .card p {
+      margin-top: 5px;
+      color: #cbd6ce;
+      font-size: 12px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 8px;
+      margin-top: 15px;
+      color: #ccc;
+      font-size: 13px;
+    }
+
+    .cta {
+      margin-top: 20px;
+    }
+
+    .cta-link {
+      display: block;
+      text-decoration: none;
+    }
+
+    .cta-button {
+      display: flex;
+      width: 100%;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 14px;
+      background: linear-gradient(135deg, #efff75 0%, #bfee00 48%, #82cf23 100%);
+      color: #000;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.3s;
+      box-shadow:
+        0 10px 24px rgba(212, 255, 0, 0.24),
+        0 4px 10px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      animation: zoomPulse 1.6s ease-in-out infinite;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background: #b8e600;
+      transform: scale(1.03);
+      outline: none;
+    }
+
+    @keyframes zoomPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .ad-link {
+      display: block;
+      margin-top: 18px;
+      color: #ffeb3b;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 15px;
+      color: #aaa;
+      font-size: 11px;
+    }
+
+    @media (max-width: 380px) {
+      body {
+        padding: 10px;
+        align-items: flex-start;
+      }
+
+      .container {
+        padding: 16px;
+        border-radius: 20px;
+      }
+
+      .card h2 {
+        font-size: 16px;
+      }
+
+      .features {
+        font-size: 12px;
+      }
+
+      .cta-button {
+        min-height: 46px;
+        padding: 8px;
+        font-size: 14px;
+        line-height: 1.2;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cta-button {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <div class="profile">
+      <img class="profile-avatar"
+        src="universh.jpg"
+        onerror="this.onerror=null;this.src='manu bhai.jpg';"
+        alt="Manu Bhai Gandhi">
+      <h1>THE CR!CKET UN!VERSE</h1>
+      <div class="subtitle">
+        Real-Time Toss • Live Coverage • Instant Predictions
+      </div>
+      <div class="members">86K+ Active Members</div>
+    </div>
+
+    <div class="stats" aria-label="Channel statistics">
+      <div class="card">
+        <h2>27,873</h2>
+        <p>Match Tips</p>
+      </div>
+      <div class="card">
+        <h2>99%</h2>
+        <p>Win Rate</p>
+      </div>
+      <div class="card">
+        <h2>4.9★</h2>
+        <p>Rating</p>
+      </div>
+    </div>
+
+    <div class="features">
+      <div>✔ Verified</div>
+      <div>🔒 Secure</div>
+      <div>📈 Profitable</div>
+      <div>⭐ Top Rated</div>
+    </div>
+
+    <div class="cta">
+      <a class="cta-link cta-button"
+        href="https://t.me/+o55kBsvFx604YjJl"
+        target="_blank"
+        rel="noopener noreferrer">
+        🚀 Join Free Telegram Channel
+      </a>
+    </div>
+
+    <a class="ad-link"
+      href="https://t.me/+Ql5drXFSsBIxOTdl"
+      target="_blank"
+      rel="noopener noreferrer">
+      THIS AD BY GLOBAL ADS
+    </a>
+
+    <footer>
+      © 2026THE CR!CKET UN!VERSE
+      <br>
+      Professional Cricket Analysis
+    </footer>
+  </main>
+</body>
+</html>
